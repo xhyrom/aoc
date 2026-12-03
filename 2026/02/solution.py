@@ -1,9 +1,9 @@
-from typing import Any, Counter
+from collections import Counter
 
 waypoints = "roygbv"
 
 
-def part_1() -> Any:
+def part_1() -> int:
     program = open("input.txt").read().strip()
     n = len(waypoints)
 
@@ -13,7 +13,7 @@ def part_1() -> Any:
     )
 
 
-def part_2() -> Any:
+def part_2() -> int:
     program = open("input.txt").read().strip()
     n = len(waypoints)
 
